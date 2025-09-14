@@ -1,0 +1,11 @@
+employee_id,full_name,email,department_id,hire_date,salary,address,is_active,salary_hike
+1,RAHUL SHARMA,rahul.sharma@example.com,101,2020-03-15,55000,"Pune, Maharashtra",1,55000
+2,PRIYA MEHTA,priya.mehta@example.com,102,2019-07-22,62000,"Mumbai, Maharashtra",1,65100
+3,AMIT VERMA,amit.verma@example.com,103,2021-01-10,48000,"Delhi, India",1,48000
+4,SNEHA KULKARNI,sneha.kulkarni@example.com,104,2018-11-05,75000,"Bengaluru, Karnataka",1,78750
+5,RAVI IYER,ravi.iyer@example.com,105,2022-06-12,50000,"Chennai, Tamil Nadu",1,50000
+6,ANJALI SARGAR,anjali.sargar@example.com,106,2021-09-25,67000,"Nagpur, Maharashtra",1,70350
+7,NEHA PATIL,neha.patil@example.com,107,2020-12-01,58000,"Hyderabad, Telangana",1,58000
+8,ARJUN SINGH,arjun.singh@example.com,108,2019-04-18,72000,"Lucknow, Uttar Pradesh",1,75600
+9,KAVITA NAIR,kavita.nair@example.com,109,2022-02-20,54000,"Kochi, Kerala",1,54000
+10,MANISH GUPTA,manish.gupta@example.com,110,2017-08-30,80000,"Jaipur, Rajasthan",1,84000

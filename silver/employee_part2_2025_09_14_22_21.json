@@ -1,0 +1,57 @@
+[
+    {
+        "employee_id":6,
+        "full_name":"Anjali Sargar",
+        "email":"anjali.sargar@example.com",
+        "department_id":106,
+        "hire_date":"2021-09-25",
+        "salary":67000.0,
+        "address":"Nagpur, Maharashtra",
+        "is_active":1,
+        "salary_hike":70350.0
+    },
+    {
+        "employee_id":7,
+        "full_name":"Neha Patil",
+        "email":"neha.patil@example.com",
+        "department_id":107,
+        "hire_date":"2020-12-01",
+        "salary":58000.0,
+        "address":"Hyderabad, Telangana",
+        "is_active":1,
+        "salary_hike":58000.0
+    },
+    {
+        "employee_id":8,
+        "full_name":"Arjun Singh",
+        "email":"arjun.singh@example.com",
+        "department_id":108,
+        "hire_date":"2019-04-18",
+        "salary":72000.0,
+        "address":"Lucknow, Uttar Pradesh",
+        "is_active":1,
+        "salary_hike":75600.0
+    },
+    {
+        "employee_id":9,
+        "full_name":"Kavita Nair",
+        "email":"kavita.nair@example.com",
+        "department_id":109,
+        "hire_date":"2022-02-20",
+        "salary":54000.0,
+        "address":"Kochi, Kerala",
+        "is_active":1,
+        "salary_hike":54000.0
+    },
+    {
+        "employee_id":10,
+        "full_name":"Manish Gupta",
+        "email":"manish.gupta@example.com",
+        "department_id":110,
+        "hire_date":"2017-08-30",
+        "salary":80000.0,
+        "address":"Jaipur, Rajasthan",
+        "is_active":1,
+        "salary_hike":84000.0
+    }
+]

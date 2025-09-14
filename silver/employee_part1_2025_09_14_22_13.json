@@ -1,0 +1,57 @@
+[
+    {
+        "employee_id":1,
+        "full_name":"Rahul Sharma",
+        "email":"rahul.sharma@example.com",
+        "department_id":101,
+        "hire_date":"2020-03-15",
+        "salary":55000.0,
+        "address":"Pune, Maharashtra",
+        "is_active":1,
+        "salary_hike":55000.0
+    },
+    {
+        "employee_id":2,
+        "full_name":"Priya Mehta",
+        "email":"priya.mehta@example.com",
+        "department_id":102,
+        "hire_date":"2019-07-22",
+        "salary":62000.0,
+        "address":"Mumbai, Maharashtra",
+        "is_active":1,
+        "salary_hike":65100.0
+    },
+    {
+        "employee_id":3,
+        "full_name":"Amit Verma",
+        "email":"amit.verma@example.com",
+        "department_id":103,
+        "hire_date":"2021-01-10",
+        "salary":48000.0,
+        "address":"Delhi, India",
+        "is_active":1,
+        "salary_hike":48000.0
+    },
+    {
+        "employee_id":4,
+        "full_name":"Sneha Kulkarni",
+        "email":"sneha.kulkarni@example.com",
+        "department_id":104,
+        "hire_date":"2018-11-05",
+        "salary":75000.0,
+        "address":"Bengaluru, Karnataka",
+        "is_active":1,
+        "salary_hike":78750.0
+    },
+    {
+        "employee_id":5,
+        "full_name":"Ravi Iyer",
+        "email":"ravi.iyer@example.com",
+        "department_id":105,
+        "hire_date":"2022-06-12",
+        "salary":50000.0,
+        "address":"Chennai, Tamil Nadu",
+        "is_active":1,
+        "salary_hike":50000.0
+    }
+]
